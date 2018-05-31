@@ -11,9 +11,10 @@ Welcome to the to-do-list wiki!
 -----------------------------
 
 ### 1.1. Keep Date Input Format
- > - when you use this program.
-When you use this program, If you want to input the 
-please keep the format like this.
+ > - when you use this program.  
+
+
+Please keep the format like this.
 
 * ` YYYY-MM-DD/HH:MM `
 
