@@ -1,7 +1,7 @@
 Welcome to the to-do-list wiki!
 
 
-# Things that you have to pay attention when you use to-do-list 
+# Pay attention when you use to-do-list 
 
 
 
