@@ -5,14 +5,13 @@ Welcome to the to-do-list wiki!
 
 
 
-## please keep this format!!
- > - when you use this program.
+
 
 
 -----------------------------
 
-### 1.1. Date Input Format
-
+### 1.1. Keep Date Input Format
+ > - when you use this program.
 When you use this program, If you want to input the 
 please keep the format like this.
 
