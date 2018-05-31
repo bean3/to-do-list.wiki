@@ -48,13 +48,10 @@ Explanation about Status.
 * ` Overdue ` This plan is timed out.  
 
 
-------------------
+------------------   
 
 
-
-### 1.4. Explanation about printed things.  
-
-Explanation about printed things.
+(We will add additional contents here :) )
 
 
 
