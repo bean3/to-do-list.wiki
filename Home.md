@@ -26,7 +26,16 @@ Please keep the format like this.
 
 ### 1.2. Way To Use Category
 
-Explanation for using Category.
+Explanation for using Category.  
+
+You can make category in this progress.  
+` potato Description YYYY-MM-DD/HH:MM Categroy `  
+
+
+
+
+
+
 
 
 
