@@ -1,14 +1,14 @@
 Welcome to the to-do-list wiki!
 
 
-# Pay attention when you use to-do-list 
+# Pay attention when you use to-do-list !
 
 
 
 
 
 
------------------------------
+
 
 ### 1.1. Keep Date Input Format
  > - when you use this program.  
@@ -24,14 +24,14 @@ Please keep the format like this.
 
 -----------------------------    
 
-### 1.2. Way To Use Category
+### 1.2. Way To Use Category   
 
-Explanation for using Category.  
+Explanation for using Category.     
 
-You can make category in this progress.  
-* ` potato Description YYYY-MM-DD/HH:MM Category `  
+You can make category in this progress.     
+- ` potato Description YYYY-MM-DD/HH:MM Category `    
 
-And you can see the that category tab is added.      
+And you can see the that category tab is added.        
 
 
 ----------------------
@@ -46,6 +46,17 @@ Explanation about Status.
 * ` Done ` : This plan is Done.  
 
 * ` Overdue ` This plan is timed out.  
+
+
+------------------
+
+
+
+### 1.4. Explanation about printed things.  
+
+Explanation about printed things.
+
+
 
 
 
