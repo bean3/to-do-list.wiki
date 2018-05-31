@@ -20,16 +20,38 @@ Please keep the format like this.
 
 * ex1) 2018-12-25/11:13 -> o
 
-* ex2) 20131-144-13/123:344 -> x
+* ex2) 20131-144-13/123:344 -> x      
 
------------------------------
+-----------------------------    
 
 ### 1.2. Way To Use Category
 
 Explanation for using Category.  
 
 You can make category in this progress.  
-` potato Description YYYY-MM-DD/HH:MM Categroy `  
+* ` potato Description YYYY-MM-DD/HH:MM Category `  
+
+And you can see the that category tab is added.      
+
+
+----------------------
+
+
+### 1.3. Explanation about Status.   
+
+Explanation about Status.
+
+* ` In progress ` : This plan is in progress.  
+
+* ` Done ` : This plan is Done.  
+
+* ` Overdue ` This plan is timed out.  
+
+
+
+
+
+
 
 
 
