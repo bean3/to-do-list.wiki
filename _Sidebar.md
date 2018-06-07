@@ -1,5 +1,5 @@
 **Wiki Contents**  
-* [home](https://github.com/bean3/to-do-list/wiki#things-that-you-have-to-pay-attention-when-you-use-to-do-list)  
+* [home](https://github.com/bean3/to-do-list/wiki#things-that-you-have-to-pay-attention-when-you-use-to-do-list)
 ---------
 * [Explanation about command](https://github.com/bean3/to-do-list/wiki#1-explanation-about-command)   
    * [View Basic Command Format](https://github.com/bean3/to-do-list/wiki#11-view-basic-command--format-and-explanation)    
