@@ -3,4 +3,4 @@
 * [Date Input Format](https://github.com/bean3/to-do-list/wiki#11-date-input-format)   
 * [Way To Use Category](https://github.com/bean3/to-do-list/wiki#12-way-to-use-category)  
 * [Explanation about Status](https://github.com/bean3/to-do-list/wiki#13-explanation-about-status)
-
+* [Basic Categorys](https://github.com/bean3/to-do-list/wiki#14-basic-categorys)
