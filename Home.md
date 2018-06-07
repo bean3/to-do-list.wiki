@@ -54,7 +54,9 @@ Explanation about Status.
 ### 1.4. Basic Categorys   
 
 We provide some Basic Categorys
-- > 추가 예정
+- > works
+- > chores
+- > free
 
 
 
