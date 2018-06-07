@@ -51,9 +51,18 @@ Explanation about Status.
 ------------------   
 
 
-### 1.4. Basic Categorys   
+### 1.4. View Detail  
 
-We provide some Basic Categorys
+We can only view up to 12 characters of Description and 7 characters of Category with ` potato `.    
+
+Then, We can view the full characters of Description and Category with the ` potato --det `    
+
+
+-------------------  
+
+### 1.5. Basic Categories   
+
+We provide some Basic Category like:
 - > works
 - > chores
 - > free
