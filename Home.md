@@ -7,14 +7,44 @@ Welcome to the to-do-list wiki!
 
 
 
+## 1. Explanation about command.
 
 
 
-### 1.1. Keep Date Input Format
- > - when you use this program.  
+### 1.1. View Basic Command  Format and Explanation.    
+
+- > please keep this format.
+
+* ` potato ` : Print All todo list.  
+
+* ` potato --mk [descrip][due][category] ` : Make a new plan.  
+
+* ` potato --rm [number] `: Remove your plan that index number is [number].  
+
+* ` potato --mod  [number] ` : Modify your plan that index number is [number].
+
+* ` potato --find [text] ` : Find your plan that includes [text].
+
+* ` potato --det [number] ` : Show details of plan that index number is [number].  
+
+* ` potato --pg [number] ` : Print the page of [number].  
+
+* ` potato --cat [text] ` : Print the plans for category which you will select.  
+
+* ` potato --uf ` : Print your unfinished plans.  
+
+* ` potato --f ` : Print your finished plans.  
+
+-----------------------------------------
+
+### 1.2. Additional rules that you have to keep while you use this program.  
 
 
-Please keep the format like this.
+
+#### 1.2.1. Due Date insertion Format   
+
+- > please keep this format.
+
 
 * ` YYYY-MM-DD/HH:MM `
 
@@ -24,7 +54,7 @@ Please keep the format like this.
 
 -----------------------------    
 
-### 1.2. Way To Use Category   
+#### 1.2.2. More Specification  To Use Category   
 
 Explanation for using Category.     
 
@@ -34,10 +64,13 @@ You can make category in this progress.
 And you can see the that category tab is added.        
 
 
-----------------------
+----------------------    
 
 
-### 1.3. Explanation about Status.   
+## 2. Explanation about others.
+---------
+
+### 2.1. Explanation about Status.   
 
 Explanation about Status.
 
@@ -51,7 +84,7 @@ Explanation about Status.
 ------------------   
 
 
-### 1.4. View Detail  
+### 2.2. View Details  
 
 We can only view up to 12 characters of Description and 7 characters of Category with ` potato `.    
 
@@ -60,7 +93,7 @@ Then, We can view the full characters of Description and Category with the ` pot
 
 -------------------  
 
-### 1.5. Basic Categories   
+### 2.3. Basic Categories that we provided.  
 
 We provide some Basic Category like:
 - > works
@@ -70,13 +103,7 @@ We provide some Basic Category like:
 
 
 
--------------
-
- -- 추가 설명사항::: ---> about 커맨드 관련해서 애매하거나 헷갈릴것이나.... + 포맷 관련해서.....추가
-
-
-
-
+---------------------
 
 
 
