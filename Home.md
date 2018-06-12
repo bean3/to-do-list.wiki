@@ -15,25 +15,31 @@ Welcome to the to-do-list wiki!
 
 - > please keep this format.
 
-* ` potato ` : Print All todo list.  
+* ` potato ` : Show Main Page & Introduction.  
 
-* ` potato --mk [descrip][due][category] ` : Make a new plan.  
+* ` potato make ` : Make a new plan. Questions for additional input will appear.    
 
-* ` potato --rm [number] `: Remove your plan that index number is [number].  
+* ` potato show ` : Print all your plans.  
 
-* ` potato --mod  [number] ` : Modify your plan that index number is [number].
+- > ` potato show --pg [number] ` : Print the page of which you entered.  
+- > ` potato show --cat `: Show All categories and print category that only you want to find.  
+- > ` potato show --uf ` : Print your unfinished plans.  
+- > ` potato show --f ` : Print your finished plans.  
 
-* ` potato --find [text] ` : Find your plan that includes [text].
 
-* ` potato --det [number] ` : Show details of plan that index number is [number].  
+* ` potato remove [index]  `: Remove your plan that index number is [number]. 
 
-* ` potato --pg [number] ` : Print the page of [number].  
+- > ` potato remove --all ` : Remove all your plans.
 
+* ` potato modify  [number] ` : Modify your plan that index number is [number].
+
+* ` potato find [text] ` : Find your plan that includes [text].
+
+* ` potato detail [number] ` : Show details of plan that index number is [number].  
+ 
 * ` potato --cat [text] ` : Print the plans for category which you will select.  
 
-* ` potato --uf ` : Print your unfinished plans.  
-
-* ` potato --f ` : Print your finished plans.  
+  
 
 -----------------------------------------
 
