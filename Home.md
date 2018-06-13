@@ -6,6 +6,17 @@ Welcome to the to-do-list wiki!
 
 
 
+### 0.0 Requirement for using this.
+* python(version>=3.6)
+* click (*pip install click*)
+* colorama (*pip install colorama*)
+
+
+-----
+
+
+
+
 
 ## 1. Explanation about command.
 
