@@ -17,6 +17,9 @@ Welcome to the to-do-list wiki!
 
 * ` potato ` : Show Main Page & Introduction.  
 
+* ` potato --help ` : Show help.    
+ You can also use with ` show ` and ` remove ` command, like ` potato show --help `.
+
 * ` potato make ` : Make a new plan. Questions for additional input will appear.    
 
 * ` potato show ` : Print all your plans.  
@@ -37,7 +40,7 @@ Welcome to the to-do-list wiki!
 
 * ` potato detail [number] ` : Show details of plan that index number is [number].  
  
-* ` potato --cat [text] ` : Print the plans for category which you will select.  
+ 
 
   
 
