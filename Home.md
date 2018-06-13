@@ -13,7 +13,8 @@ Welcome to the to-do-list wiki!
 
 ### 1.1. View Basic Command  Format and Explanation.    
 
-- > please keep this format.
+  please keep this format.    
+
 
 * ` potato ` : Show Main Page & Introduction.  
 
@@ -95,9 +96,9 @@ Explanation about Status.
 
 ### 2.2. View Details  
 
-We can only view up to 12 characters of Description and 7 characters of Category with ` potato `.    
+We can only view up to 12 characters of Description and 7 characters of Category with ` potato show  `.    
 
-Then, We can view the full characters of Description and Category with the ` potato --det `    
+Then, We can view the full characters of Description and Category with the ` potato detail `    
 
 
 -------------------  
